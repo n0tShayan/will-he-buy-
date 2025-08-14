@@ -1,4 +1,4 @@
-# will-he-buy
+# will-he-buy?
 Online shopping decisions rely on how consumers engage with online store content. You work for a new startup company that has just launched a new online shopping website. The marketing team asks you, a new data scientist, to review a dataset of online shoppers' purchasing intentions gathered over the last year. Specifically, the team wants you to generate some insights into customer browsing behaviors in November and December, the busiest months for shoppers. You have decided to identify two groups of customers: those with a low purchase rate and returning customers. After identifying these groups, you want to determine the probability that any of these customers will make a purchase in a new marketing campaign to help gauge potential success for next year's sales.
 
 ### Data description:
@@ -22,3 +22,13 @@ You are given an `online_shopping_session_data.csv` that contains several column
 |`Month`|month of the session date|
 |`CustomerType`|customer type|
 |`Purchase`|class label whether the customer make a purchase|
+
+<img width="572" height="428" alt="image" src="https://github.com/user-attachments/assets/9094c936-f0e2-48aa-9712-fef742b6eee6" />
+
+Current purchase rate for the returning customer: 0.1955937667920473
+<br>
+Increased purchase rate for the returning customer: 0.22493283181085436
+<br>
+probability of having <100 sales: 0.0987778660962733
+<br>
+probability of having at least 100 sales: 0.9012221339037267
